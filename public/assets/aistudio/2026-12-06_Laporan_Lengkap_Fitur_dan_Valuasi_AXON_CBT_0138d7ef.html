@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="id" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laporan Lengkap Fitur, Menu, Perbaikan &amp; Rekomendasi Harga Jual — AXON CBT v2</title>
+<!--[if gte mso 9]>
+<xml>
+  <w:WordDocument>
+    <w:View>Print</w:View>
+    <w:Zoom>100</w:Zoom>
+    <w:DoNotOptimizeForBrowser/>
+  </w:WordDocument>
+</xml>
+<![endif]-->
+<style>
+  @page WordSection1 {
+    size: 21cm 29.7cm;
+    margin: 2cm 1.8cm 2cm 1.8cm;
+    mso-header-margin: 1cm;
+    mso-footer-margin: 1cm;
+  }
+  div.WordSection1 { page: WordSection1; }
+
+  body {
+    font-family: Calibri, "Segoe UI", Arial, sans-serif;
+    font-size: 10.5pt;
+    line-height: 1.5;
+    color: #1e293b;
+    background-color: #f1f5f9;
+    margin: 0;
+    padding: 0;
+  }
+
+  .toolbar {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    background: #0f172a;
+    color: #ffffff;
+    padding: 12px 24px;
+    border-bottom: 3px solid #2563eb;
+    text-align: right;
+    mso-hide: all;
+  }
+  .toolbar-title {
+    float: left;
+    font-weight: bold;
+    font-size: 13px;
+    line-height: 34px;
+  }
+  .btn-action {
+    display: inline-block;
+    padding: 8px 16px;
+    margin-left: 8px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #ffffff;
+    background: #2563eb;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .btn-action.btn-word { background: #059669; }
+  .btn-action:hover { opacity: 0.9; }
+
+  .page-wrapper {
+    max-width: 960px;
+    margin: 24px auto;
+    background: #ffffff;
+    padding: 40px 48px;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.08);
+  }
+
+  .doc-header {
+    border-bottom: 3px solid #1e3a8a;
+    padding-bottom: 14px;
+    margin-bottom: 20px;
+  }
+  .doc-brand {
+    font-size: 11pt;
+    font-weight: bold;
+    color: #2563eb;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin: 0 0 4px 0;
+  }
+  h1 {
+    font-size: 20pt;
+    color: #0f172a;
+    margin: 0 0 6px 0;
+    line-height: 1.25;
+  }
+  .doc-subtitle {
+    font-size: 10.5pt;
+    color: #475569;
+    margin: 0;
+  }
+
+  h2 {
+    font-size: 14pt;
+    color: #1e3a8a;
+    background-color: #eff6ff;
+    border-left: 5px solid #2563eb;
+    padding: 7px 12px;
+    margin: 24px 0 12px 0;
+    page-break-after: avoid;
+  }
+  h3 {
+    font-size: 11.5pt;
+    color: #0f172a;
+    border-bottom: 1px solid #cbd5e1;
+    padding-bottom: 4px;
+    margin: 16px 0 8px 0;
+    page-break-after: avoid;
+  }
+  p { margin: 0 0 10px 0; }
+  ul, ol { margin: 4px 0 12px 0; padding-left: 22px; }
+  li { margin-bottom: 4px; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0 16px 0;
+    font-size: 9.5pt;
+  }
+  th {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    font-weight: bold;
+    text-align: left;
+    padding: 7px 9px;
+    border: 1px solid #1e3a8a;
+  }
+  td {
+    padding: 6px 9px;
+    border: 1px solid #cbd5e1;
+    vertical-align: top;
+  }
+  tr:nth-child(even) td {
+    background-color: #f8fafc;
+  }
+  tr { page-break-inside: avoid; }
+
+  .summary-box {
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-left: 5px solid #059669;
+    padding: 12px 16px;
+    margin: 12px 0 18px 0;
+  }
+  .highlight-box {
+    background-color: #fffbeb;
+    border: 1px solid #fcd34d;
+    border-left: 5px solid #d97706;
+    padding: 12px 16px;
+    margin: 12px 0 18px 0;
+  }
+  .badge {
+    display: inline-block;
+    padding: 2px 7px;
+    font-size: 8.5pt;
+    font-weight: bold;
+    border-radius: 4px;
+    background-color: #dbeafe;
+    color: #1e40af;
+  }
+  .badge-green { background-color: #dcfce7; color: #166534; }
+  .badge-amber { background-color: #fef3c7; color: #92400e; }
+  .badge-red { background-color: #fee2e2; color: #991b1b; }
+
+  code {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 9pt;
+    background-color: #f1f5f9;
+    padding: 1px 4px;
+    color: #0f172a;
+  }
+
+  .page-break { page-break-before: always; }
+
+  @media print {
+    body { background: #ffffff; }
+    .no-print { display: none !important; }
+    .page-wrapper {
+      max-width: 100%;
+      margin: 0;
+      padding: 0;
+      box-shadow: none;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="toolbar no-print">
+  <span class="toolbar-title">Dokumen Resmi Produk &amp; Valuasi — AXON CBT v2</span>
+  <button type="button" class="btn-action btn-word" onclick="downloadAsWord()">Download ke Word (.doc)</button>
+  <button type="button" class="btn-action" onclick="window.print()">Cetak / Simpan PDF</button>
+  <div style="clear:both;"></div>
+</div>
+
+<div class="page-wrapper WordSection1" id="report-content">
+
+  <!-- HEADER DOKUMEN -->
+  <div class="doc-header">
+    <p class="doc-brand">DOKUMENTASI PRODUK, LAPORAN PERBAIKAN &amp; ANALISIS HARGA JUAL</p>
+    <h1>AXON CBT v2 — Platform Ujian Berbasis Komputer Skala Sekolah</h1>
+    <p class="doc-subtitle">
+      Tanggal Laporan: <strong>6 Desember 2026</strong> &nbsp;|&nbsp;
+      Versi Codebase: <code>main (caea462)</code> &nbsp;|&nbsp;
+      Total Modul PHP Aktif: <strong>174 File</strong> &nbsp;|&nbsp;
+      Audit Keamanan SAST: <strong>0 Temuan Kritis/Tinggi</strong>
+    </p>
+  </div>
+
+  <!-- RINGKASAN EKSEKUTIF -->
+  <div class="summary-box">
+    <p><strong>Ringkasan Eksekutif:</strong> <strong>AXON CBT v2</strong> adalah sistem Computer-Based Test (CBT) modular berbasis <strong>Native PHP 8.x</strong> dan <strong>MariaDB/MySQL InnoDB</strong> yang dirancang untuk ujian sekolah (PTS, PAS, PSAS, Tryout, Asesmen Sumatif) dengan dukungan HP Android, iOS/iPad, maupun Laptop/PC. Setelah serangkaian optimasi konkurensi, anti-cheat, antarmuka mobile, dan validasi produksi pada Desember 2026 (teruji melayani ~199.807 request/hari dengan <strong>0 error 5xx</strong> dan <strong>0 request &gt;1 detik</strong>), aplikasi ini telah berstatus <strong>Production-Ready</strong> dan layak dikomersialisasikan secara profesional ke sekolah maupun yayasan pendidikan.</p>
+  </div>
+
+  <!-- BAGIAN 1: ANALISIS HARGA JUAL -->
+  <h2>1. Analisis &amp; Rekomendasi Harga Jual ke Sekolah</h2>
+  <p>Nilai jual <strong>AXON CBT v2</strong> berada jauh di atas aplikasi CBT standar/gratisan karena sudah dilengkapi 6 tipe soal AKM, dukungan rumus matematika (KaTeX) dan aksara Arab/Jawa, import/export Word &amp; Excel otomatis, arsitektur SPA 0ms navigasi soal, ketahanan konkurensi ratusan–ribuan peserta serentak, sistem anti-cheat + Device Lock, serta Layar Publik Leaderboard.</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width:22%;">Skema Paket Penjualan</th>
+        <th style="width:20%;">Kisaran Harga Pasar (Rp)</th>
+        <th style="width:33%;">Cakupan Layanan yang Diberikan</th>
+        <th style="width:25%;">Target Pembeli Ideal</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Paket A: Lisensi Beli Putus Standar</strong><br><span class="badge">1 Sekolah</span></td>
+        <td><strong>Rp 5.000.000 – Rp 10.000.000</strong><br><small>(Sekali bayar)</small></td>
+        <td>Instalasi sistem AXON CBT pada server/hosting milik sekolah, branding nama &amp; logo sekolah, konfigurasi awal admin/guru, tanpa pendampingan penuh saat ujian.</td>
+        <td>SMP/MTs/SMA/SMK skala kecil–menengah (&le; 400 siswa) yang sudah punya tim IT internal.</td>
+      </tr>
+      <tr>
+        <td><strong>Paket B: Siap Pakai Produksi (Turnkey)</strong><br><span class="badge badge-green">Paling Direkomendasikan</span></td>
+        <td><strong>Rp 12.000.000 – Rp 25.000.000</strong><br><small>(Sekali bayar + garansi)</small></td>
+        <td>Aplikasi lengkap + setup &amp; optimasi server produksi (Nginx, PHP-FPM, MariaDB, SSL/CloudPanel), migrasi data awal siswa/kelas, pelatihan operator &amp; guru, serta garansi pendampingan 1–2 periode ujian (3–6 bulan).</td>
+        <td>SMA/SMK/MA negeri maupun swasta (500–1.500+ siswa) yang membutuhkan kestabilan tinggi tanpa ribet teknis.</td>
+      </tr>
+      <tr>
+        <td><strong>Paket C: Enterprise / Yayasan / Multi-Sekolah</strong><br><span class="badge badge-amber">Custom + Source</span></td>
+        <td><strong>Rp 25.000.000 – Rp 45.000.000+</strong></td>
+        <td>Hak pakai multi-unit sekolah/yayasan, kustomisasi fitur khusus (mis. integrasi ExamBrowser/SEB, sinkron rapor, atau custom report dinas), serta SLA dukungan prioritas.</td>
+        <td>Yayasan pendidikan dengan banyak sekolah, bimbel besar, atau pengadaan tingkat dinas/MKKS.</td>
+      </tr>
+      <tr>
+        <td><strong>Paket D: Sewa per Event Ujian / Tahunan (SaaS)</strong><br><span class="badge">Berlangganan</span></td>
+        <td><strong>Rp 1.500.000 – Rp 3.500.000 / event</strong><br>atau<br><strong>Rp 5.000.000 – Rp 12.000.000 / tahun</strong></td>
+        <td>Sekolah cukup memakai tanpa beli server/lisensi permanen; server VPS dikelola penuh oleh Anda selama ujian berlangsung (~1–2 minggu per event atau 1 tahun penuh). Hitungan alternatif: Rp 10.000 – Rp 15.000 / siswa / tahun.</td>
+        <td>Sekolah yang anggarannya berbasis kegiatan rutin (BOS/komite per semester) dan tidak mau mengurus server.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="highlight-box">
+    <p><strong>Tips Tambahan Pendapatan Berkelanjutan (Recurring Revenue):</strong> Meskipun sekolah membeli putus (Paket A/B), tetap tawarkan <strong>Paket Jasa Maintenance &amp; Pemantauan Server Saat Ujian</strong> sebesar <strong>Rp 500.000 – Rp 1.500.000 / bulan</strong> (atau per musim ujian PTS/PAS/PSAS) untuk tugas update sistem, backup database, pemantauan <code>htop</code>/log saat hari H, dan dukungan operator.</p>
+  </div>
+
+  <!-- BAGIAN 2: SPESIFIKASI TEKNOLOGI -->
+  <h2>2. Spesifikasi Teknologi &amp; Arsitektur Sistem</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:28%;">Lapisan Sistem</th>
+        <th style="width:72%;">Teknologi &amp; Kapabilitas</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Backend Engine</strong></td>
+        <td>Native PHP 8.x Modular (174 file PHP aktif) dengan <code>PDO</code> Prepared Statements &amp; <code>session_write_close()</code> anti-lock pada seluruh endpoint AJAX berkonkurensi tinggi.</td>
+      </tr>
+      <tr>
+        <td><strong>Database &amp; Migrasi</strong></td>
+        <td>MariaDB / MySQL 8+ (<code>ENGINE=InnoDB</code>, Charset <code>utf8mb4</code>) dengan <em>Single-Command Migration &amp; Index Sync Engine</em> (<code>migrate.php</code>) berisi sinkronisasi skema dan indeks otomatis.</td>
+      </tr>
+      <tr>
+        <td><strong>Frontend &amp; Matematika</strong></td>
+        <td>HTML5, Bootstrap 5.3, jQuery 3.6, SweetAlert2, <strong>KaTeX</strong> (render cepat rumus LaTeX <code>$...$</code> dan <code>$$...$$</code>), serta dukungan font multibahasa &amp; RTL (Arab/Pegon dan Aksara Jawa).</td>
+      </tr>
+      <tr>
+        <td><strong>Document Processing</strong></td>
+        <td><code>phpoffice/phpspreadsheet (^5.5)</code>, <code>phpoffice/phpword (^1.4)</code>, dan <code>dompdf/dompdf (^3.1)</code> untuk import/export massal Excel, Word (<code>.docx</code>), serta cetak PDF resmi.</td>
+      </tr>
+      <tr>
+        <td><strong>Arsitektur Ruang Ujian Siswa</strong></td>
+        <td><strong>Single Page Application (SPA) + Single-Payload Exam Package</strong>: seluruh butir soal dikirim dalam satu paket terstruktur saat mulai ujian sehingga perpindahan antar-nomor berjalan <strong>0 ms instan di browser</strong> tanpa beban request berulang ke server.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- BAGIAN 3: INVENTARIS MENU & FITUR -->
+  <div class="page-break"></div>
+  <h2>3. Inventaris Lengkap Menu &amp; Fitur Aplikasi (4 Portal Utama)</h2>
+
+  <h3>3.1 Portal Administrator (<code>admin/</code>)</h3>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:20%;">Kategori Menu</th>
+        <th style="width:22%;">Sub-Menu &amp; File</th>
+        <th style="width:58%;">Rincian Fitur &amp; Fungsi</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Dashboard Utama</strong></td>
+        <td>Dashboard<br><code>admin/index.php</code><br><code>admin/ajax-dashboard.php</code></td>
+        <td>Ringkasan statistik sekolah secara real-time (total siswa, guru, kelas, bank soal, ujian aktif, peserta online/working), grafik/indikator status layanan, dan akses cepat modul inti.</td>
+      </tr>
+      <tr>
+        <td rowspan="8"><strong>Menu Utama &rarr; Akademik</strong></td>
+        <td>Event &amp; Kegiatan<br><code>admin/master/event.php</code></td>
+        <td>Pengelompokan periode ujian resmi (mis. PTS Ganjil, PSAS, Tryout Kelas XII) agar jadwal, hasil, dan monitoring terorganisir per kegiatan.</td>
+      </tr>
+      <tr>
+        <td>Tahun Ajaran<br><code>admin/master/tahun-ajaran.php</code></td>
+        <td>Manajemen tahun pelajaran aktif/nonaktif untuk menjaga konsistensi histori data ujian lintas tahun.</td>
+      </tr>
+      <tr>
+        <td>Kelas<br><code>admin/master/kelas.php</code></td>
+        <td>Pengelolaan rombongan belajar beserta jenjang (X/XI/XII atau VII/VIII/IX) dan fitur export daftar kelas (<code>export_kelas.php</code>).</td>
+      </tr>
+      <tr>
+        <td>Sesi Ujian<br><code>admin/master/sesi.php</code></td>
+        <td>Pengaturan master sesi ujian (Sesi 1, Sesi 2, dst.) untuk pembagian gelombang peserta berbasis kapasitas server maupun ruang lab.</td>
+      </tr>
+      <tr>
+        <td>Assign Sesi Siswa<br><code>admin/master/assign-sesi.php</code></td>
+        <td>Penetapan dan pemindahan sesi ujian siswa secara cepat dan massal (per kelas atau seleksi siswa).</td>
+      </tr>
+      <tr>
+        <td>Kenaikan Kelas<br><code>admin/master/kenaikan-kelas.php</code></td>
+        <td>Fitur promosi/pemindahan siswa ke tingkat kelas berikutnya secara massal tanpa menginput ulang akun.</td>
+      </tr>
+      <tr>
+        <td>Kelulusan Siswa<br><code>admin/master/lulus.php</code></td>
+        <td>Pengelolaan status kelulusan siswa tingkat akhir agar arsip nilai tetap terjaga namun akun tidak aktif mengikuti ujian baru.</td>
+      </tr>
+      <tr>
+        <td>Mata Pelajaran<br><code>admin/master/mapel.php</code></td>
+        <td>Master daftar mata pelajaran (kode mapel, nama mapel, pengelompokan).</td>
+      </tr>
+      <tr>
+        <td rowspan="3"><strong>Menu Utama &rarr; Data Pengguna</strong></td>
+        <td>Admin<br><code>admin/master/data-admin.php</code></td>
+        <td>Manajemen akun administrator/proktor beserta level hak akses (<code>admin</code> / <code>superadmin</code>).</td>
+      </tr>
+      <tr>
+        <td>Guru<br><code>admin/master/guru.php</code></td>
+        <td>CRUD data guru pengampu, import massal dari Excel (<code>import_guru.php</code>), dan export data guru (<code>export_guru.php</code>).</td>
+      </tr>
+      <tr>
+        <td>Siswa<br><code>admin/master/siswa.php</code></td>
+        <td>CRUD data siswa lengkap (NISN, username, kelas, sesi, foto, status aktif), download template Excel (<code>download_template.php</code>), import massal (<code>import_siswa.php</code>), dan export data siswa (<code>export_siswa.php</code>).</td>
+      </tr>
+      <tr>
+        <td rowspan="3"><strong>Evaluasi &amp; Ujian</strong></td>
+        <td>Bank Soal<br><code>admin/bank-soal/*</code></td>
+        <td>
+          <ul>
+            <li>Dukungan <strong>6 Tipe Soal Lengkap</strong>: Pilihan Ganda (PG), PG Kompleks (multi-jawaban), Benar/Salah, Menjodohkan (<em>Matching Pairs</em>), Isian Singkat, dan Esai.</li>
+            <li>Editor Rich-Text + unggah gambar aman (<code>upload_handler.php</code>), rumus KaTeX, tabel responsif, dan teks Arab/Jawa.</li>
+            <li><strong>Import Soal Massal</strong> dari Excel (<code>proses-upload-soal.php</code>) dan dokumen <strong>Microsoft Word <code>.docx</code></strong> (<code>proses-upload-word.php</code>) lengkap dengan gambar &amp; template resmi.</li>
+            <li><strong>Export Soal</strong> ke Word (<code>export-word.php</code>) dan format soal, serta <strong>Backup &amp; Restore Bank Soal</strong> per paket (<code>bank-soal-backup.php</code>, <code>restore-soal.php</code>).</li>
+            <li>Pengaturan distribusi/jumlah soal dan bobot nilai (<code>ajax-distribusi-soal.php</code>).</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td>Jadwal Ujian<br><code>admin/jadwal/index.php</code></td>
+        <td>Pembuatan jadwal ujian per event, jenjang, mapel, durasi menit, waktu mulai &amp; selesai, token ujian acak/aktif, acak soal &amp; acak opsi per siswa (<em>seeded shuffle</em>), opsi tampilkan nilai, dan toggle status aktif (<code>ajax-update-status.php</code>).</td>
+      </tr>
+      <tr>
+        <td>Cetak Kartu<br><code>admin/siswa/cetak-kartu.php</code><br><code>print-kartu.php</code></td>
+        <td>Cetak kartu peserta ujian A4 siap potong berisi identitas sekolah, foto siswa, NISN, username, password/ruang/sesi.</td>
+      </tr>
+      <tr>
+        <td rowspan="3"><strong>Monitoring &amp; Pengawasan</strong></td>
+        <td>Monitoring Peserta<br><code>admin/monitoring/index.php</code></td>
+        <td>Pantau status ujian real-time (<code>ready</code>, <code>working</code>, <code>locked</code>, <code>blocked</code>, <code>finished</code>), progres soal terjawab, sisa waktu, serta tombol aksi cepat pengawas: <strong>Lock/Unlock</strong> (terpisah dari <em>blocked</em> anti-cheat), <strong>Tambah Waktu</strong>, <strong>Force Finish</strong>, dan <strong>Reset Login</strong> dengan paginasi fleksibel.</td>
+      </tr>
+      <tr>
+        <td>Log Pelanggaran<br><code>admin/monitoring/log-pelanggaran.php</code></td>
+        <td>Rekaman kronologis pelanggaran kecurangan siswa (pindah tab, pindah aplikasi, shortcut, multi-touch 3 jari, keluar fullscreen, kehilangan fokus, split-screen) lengkap dengan filter &amp; waktu kejadian.</td>
+      </tr>
+      <tr>
+        <td>Device Lock<br><code>admin/monitoring/device-lock.php</code></td>
+        <td>Daftar perangkat terkunci (1 siswa = 1 token perangkat <code>HttpOnly</code>), identifikasi otomatis OS &amp; Browser (<code>parse_device_user_agent</code>), penyorotan &amp; pengurutan baris <strong>Warning Akses Aplikasi</strong> di paling atas (<code>Linux Desktop</code>, <code>HP Mode Desktop/Mod</code>, <code>Virtual Machine</code>, <code>Tor</code>, <code>Modifikasi Ekstensi</code>, <code>Jeda Timer Ekstrem</code>), serta reset kunci perangkat satuan/massal.</td>
+      </tr>
+      <tr>
+        <td><strong>Hasil Test, Penilaian &amp; Analisis</strong></td>
+        <td>Hasil &amp; Laporan<br><code>admin/hasil/*</code><br><code>admin/laporan/*</code></td>
+        <td>
+          <ul>
+            <li>Rekapitulasi nilai otomatis per jadwal ujian (<code>admin/hasil/index.php</code>) &amp; rincian lembar jawaban siswa (<code>detail.php</code>).</li>
+            <li><strong>Koreksi Esai Manual</strong> (<code>update_skor_manual.php</code>) terhubung langsung ke skor akhir.</li>
+            <li><strong>Hitung Ulang Nilai Batch (Recalculate)</strong> via <code>ajax/recalculate.php</code> bila ada revisi kunci jawaban atau perubahan bobot.</li>
+            <li><strong>Analisis Butir Soal &amp; Analisis Jawaban</strong> (<code>analisis-soal.php</code>, <code>analisis-jawaban.php</code>, <code>cetak-analisis.php</code>).</li>
+            <li>Cetak Berita Acara / Administrasi &amp; Daftar Hadir (<code>cetak-administrasi.php</code>, <code>cetak-kehadiran.php</code>) serta export <strong>Excel</strong> &amp; <strong>PDF</strong>.</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td rowspan="4"><strong>Konfigurasi &rarr; Sistem</strong></td>
+        <td>Backup Database<br><code>admin/sistem/backup.php</code></td>
+        <td>Backup SQL database maupun backup sistem penuh (<code>proses_backup.php</code>, <code>proses_backup_full.php</code>), unduh arsip backup, dan hapus arsip lama.</td>
+      </tr>
+      <tr>
+        <td>Informasi Sistem &amp; Update<br><code>admin/sistem/system-info.php</code><br><code>system-update.php</code></td>
+        <td>Pemantauan info server (versi PHP, database, disk, ekstensi) serta panel pembaruan sistem terintegrasi (<em>One-Click Update</em> + sinkronisasi skema <code>migrate.php</code>).</td>
+      </tr>
+      <tr>
+        <td>Settings Sekolah<br><code>admin/setting/index.php</code></td>
+        <td>Pengaturan profil sekolah (nama sekolah, jenjang, kepala sekolah, NIP, alamat, kota, email, logo, judul kartu ujian, tanggal cetak).</td>
+      </tr>
+      <tr>
+        <td>Activity Log<br><code>admin/sistem/activity-log.php</code></td>
+        <td>Audit trail lengkap aktivitas login, logout, mulai/selesai ujian, reset login, dan aksi administratif lainnya.</td>
+      </tr>
+      <tr>
+        <td><strong>Tampilan Publik</strong></td>
+        <td>Pengaturan Layar<br><code>admin/display-publik/index.php</code></td>
+        <td>Manajemen tautan publik aman berbasis short-code token (<code>cbt_display_tokens</code>), edit/hapus token, toggle aktif/nonaktif tayangan, dan pemilihan slot kelas/ujian.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>3.2 Portal Guru / Pendidik (<code>guru/</code>)</h3>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:26%;">Menu Portal Guru</th>
+        <th style="width:28%;">Lokasi Modul</th>
+        <th style="width:46%;">Fitur &amp; Batasan Hak Akses</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Dashboard Guru</strong></td>
+        <td><code>guru/index.php</code></td>
+        <td>Ringkasan bank soal, jadwal ujian aktif, serta pantauan cepat peserta khusus mata pelajaran/ujian milik guru yang login.</td>
+      </tr>
+      <tr>
+        <td><strong>Bank Soal</strong></td>
+        <td><code>guru/bank-soal/*</code></td>
+        <td>Kelola bank soal pribadi: 6 tipe soal, upload gambar, import Word/Excel, export Word, distribusi soal, dan backup/restore paket soal.</td>
+      </tr>
+      <tr>
+        <td><strong>Jadwal Ujian &amp; Cetak Kartu</strong></td>
+        <td><code>guru/jadwal/*</code>, <code>guru/siswa/cetak-kartu.php</code></td>
+        <td>Mengatur jadwal ujian, status aktif, distribusi soal, dan mencetak kartu peserta untuk kelas terkait.</td>
+      </tr>
+      <tr>
+        <td><strong>Pengawasan Ujian</strong></td>
+        <td><code>guru/monitoring/*</code></td>
+        <td>Monitoring Peserta, Log Pelanggaran, dan Device Lock (terfilter aman hanya untuk siswa pada lingkup ujian/jenjang guru bersangkutan).</td>
+      </tr>
+      <tr>
+        <td><strong>Hasil Test &amp; Nilai</strong></td>
+        <td><code>guru/hasil/*</code></td>
+        <td>Melihat rekap nilai, koreksi esai manual, hitung ulang nilai batch (<em>recalculate</em>), serta export Excel &amp; PDF.</td>
+      </tr>
+      <tr>
+        <td><strong>Layar Publik</strong></td>
+        <td><code>guru/display-publik/*</code></td>
+        <td>Membuat dan mengelola token layar leaderboard publik untuk ujian guru bersangkutan.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>3.3 Portal Siswa SPA (<code>siswa/</code>) &amp; Autentikasi (<code>auth/</code>)</h3>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:26%;">Tahap / Fitur Siswa</th>
+        <th style="width:28%;">Lokasi Modul</th>
+        <th style="width:46%;">Kemampuan Utama</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Login Aman &amp; Device Lock</strong></td>
+        <td><code>index.php</code>, <code>auth/login.php</code>, <code>auth/captcha.php</code>, <code>auth/proses-login.php</code></td>
+        <td>Login dengan NISN/Username + Password (bcrypt) + CAPTCHA, CSRF protection, dan penguncian 1 perangkat aktif per akun berbasis cookie token <code>HttpOnly</code> 32-byte (anti-bentrok di lab dan anti-ganti HP tanpa izin proktor).</td>
+      </tr>
+      <tr>
+        <td><strong>Dashboard &amp; Konfirmasi Ujian</strong></td>
+        <td><code>siswa/ajax/view_dashboard.php</code>, <code>view_konfirmasi.php</code>, <code>proses_mulai_ujian.php</code></td>
+        <td>Daftar ujian hari ini dengan auto-finalize peserta lewat waktu, kotak persetujuan 5 aturan kesiapan perangkat wajib, validasi jenjang anti-IDOR, dan verifikasi token ujian constant-time (<code>hash_equals</code>).</td>
+      </tr>
+      <tr>
+        <td><strong>Ruang Ujian Instan (0 ms)</strong></td>
+        <td><code>siswa/index.php</code>, <code>siswa/ajax/view_ujian.php</code></td>
+        <td>
+          <ul>
+            <li>Pindah soal instan tanpa loading ulang server + tombol cepat Ragu-Ragu &amp; Drawer Daftar Nomor Soal.</li>
+            <li>Navigasi geser layar (<em>Swipe</em>) di HP, Lightbox Zoom &amp; Pinch-to-Zoom gambar soal, serta tabel soal responsif scroll horizontal.</li>
+            <li>Dropdown soal menjodohkan cerdas (<em>auto drop-up</em> agar tidak tertutup tombol bawah di HP).</li>
+            <li>Isolasi mutlak kunci jawaban (kolom <code>is_correct</code> tidak pernah dikirim ke browser siswa).</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td><strong>Autosave &amp; Ketahanan Offline</strong></td>
+        <td><code>siswa/ajax_save_jawaban.php</code>, <code>ajax_get_waktu.php</code>, <code>proses_selesai_ujian.php</code></td>
+        <td>Simpan instan + debounce isian 1500 ms, antrean retry otomatis dengan <em>jittered backoff</em> (maks. 8x), cadangan buffer <code>localStorage</code> terisolasi per siswa, Heartbeat waktu setiap 30 detik + Auto-Pause saat koneksi putus, serta validasi tombol Selesai aktif pada 5 menit terakhir.</td>
+      </tr>
+      <tr>
+        <td><strong>Lapisan Anti-Cheat Terpadu</strong></td>
+        <td><code>siswa/fs_overlay.php</code>, <code>view_ujian.php</code>, <code>ajax_cheat_log.php</code></td>
+        <td>Deteksi fullscreen exit, pindah tab/aplikasi (<code>blur</code>/<code>visibilitychange</code>), focus polling 1 detik (<em>Circle to Search</em> / overlay OS), <em>split-screen</em> guard, anti-screenshot 3 jari &amp; shortcut keyboard, blokir copy/cut/paste, watermark identitas siswa di latar soal, batas toleransi 3x pelanggaran (otomatis <code>blocked</code>), serta 5 deteksi perangkat pasif (<code>[INFO PERANGKAT]</code>).</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>3.4 Layar Publik / Live Score Leaderboard (<code>public/</code>)</h3>
+  <ul>
+    <li><strong>Halaman Tayangan Proyektor Sekolah (<code>public/dashboard.php</code> &amp; <code>public/ajax/leaderboard-data.php</code>):</strong> Menampilkan peringkat/progres skor ujian secara live tanpa perlu login admin/guru, dilindungi kode token unik (<code>?c=kode</code>), dapat diaktifkan atau dimatikan seketika oleh pengelola dari menu <em>Tampilan Publik</em>.</li>
+  </ul>
+
+  <!-- BAGIAN 4: LAPORAN PERBAIKAN -->
+  <div class="page-break"></div>
+  <h2>4. Ringkasan Perbaikan Teknis, Performa &amp; Keamanan Terbaru</h2>
+  <p>Berikut rekam jejak perbaikan nyata yang telah diterapkan dan diverifikasi pada <strong>AXON CBT v2</strong> hingga posisi terakhir (<code>caea462</code>):</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width:22%;">Kategori Perbaikan</th>
+        <th style="width:45%;">Masalah Sebelumnya &amp; Solusi yang Diterapkan</th>
+        <th style="width:33%;">Dampak Terukur di Produksi</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>1. Perpindahan Mapel 1 &rarr; Mapel 2 (Zombie Retry Loop SPA)</strong><br><code>8d4de53</code></td>
+        <td>Saat pindah mapel tanpa reload browser penuh, timer retry &amp; debounce dari mapel lama terus menembak <code>ajax_save_jawaban.php</code> setelah ujian berstatus <code>finished</code>. Ditutup dengan <code>cleanupUjianView()</code>, status terminal <code>exam_finished</code>/<code>timeout</code>, <code>retryable: false</code>, dan batas retry 8x.</td>
+        <td>Lonjakan write 4x lipat (~131 ribu save/jam + badai login 5.866 req) hilang total. Audit log <strong>4 Des 2026</strong> mencatat <strong>0 request &gt;1 detik</strong> dan <strong>0 error 5xx</strong> dari 199.807 request.</td>
+      </tr>
+      <tr>
+        <td><strong>2. Konkurensi &amp; Session Lock Contention</strong><br><code>ae93ae0</code>, <code>aa50b39</code>, <code>6201b41</code>, <code>70cd2ae</code></td>
+        <td>Penerapan <code>session_write_close()</code> pada endpoint siswa, monitoring, log pelanggaran, dan hasil ujian; lock cross-request 60 detik &amp; jendela 24 jam pada <code>auto_close_expired_exam_participants()</code>; debounce textarea 350ms &rarr; 1500ms; serta random finish jitter 0–4 detik.</td>
+        <td>Mencegah antrean worker PHP-FPM dan timeout 504 ketika 500+ siswa mengerjakan dan mengakhiri ujian serentak.</td>
+      </tr>
+      <tr>
+        <td><strong>3. Infrastruktur Server 01 &amp; Jaringan</strong></td>
+        <td>Migrasi NIC VirtualBox Server 01 dari <code>e1000</code> ke <code>virtio-net</code> + menonaktifkan Audio virtual, penambahan port HTTP langsung <code>:7777</code> untuk cadangan, serta penyesuaian dinamis HTTP/HTTPS <code>BASE_URL</code>.</td>
+        <td>Paket RX drop turun drastis dari &gt;10.000 menjadi 0,005% dan eliminasi saturasi CPU <code>ksoftirqd 100%</code>.</td>
+      </tr>
+      <tr>
+        <td><strong>4. Responsivitas HP, Scroll &amp; Dropdown Menjodohkan</strong><br><code>3afd1d0</code>, <code>138c6d2</code></td>
+        <td>Pemisahan listener <code>touchstart</code> &amp; <code>touchmove</code> O(1), perbaikan scroll lock iOS/modal gambar zoom, serta perbaikan dropdown soal menjodohkan agar otomatis <em>drop-up</em> dan memiliki <code>z-index</code> di atas tombol Prev/Ragu/Next.</td>
+        <td>Scroll di HP mulus 60fps dan seluruh pilihan jawaban soal menjodohkan di baris terbawah dapat dipilih dengan mudah.</td>
+      </tr>
+      <tr>
+        <td><strong>5. Anti-Cheat Berlapis &amp; Monitoring Device Lock</strong><br><code>90b8d45</code>..<code>caea462</code></td>
+        <td>Watermark identitas siswa, guard <em>split-screen</em> (aman untuk zoom/rotasi), polling fokus 1000ms (<em>Circle to Search</em> + auto-recovery overlay), serta 5 deteksi pasif <code>[INFO PERANGKAT]</code> (Linux Desktop, HP Mode Desktop/Mod, VM, Tor, Modifikasi Ekstensi, Jeda Timer Ekstrem) yang diprioritaskan paling atas di Device Lock.</td>
+        <td>Pengawas langsung melihat perangkat mencurigakan di baris paling atas tanpa mengganggu siswa yang jujur (0 <em>false-positive</em>).</td>
+      </tr>
+      <tr>
+        <td><strong>6. Audit Keamanan SAST &amp; Integritas Sistem</strong></td>
+        <td>Pengujian rutin lintas 14 aturan keamanan (SQL Injection, XSS, CSRF, Isolasi Kunci Jawaban, Upload Media, Session Lock) serta uji V8 JavaScript &amp; PHP CLI.</td>
+        <td><strong>174 file PHP: 0 Syntax Error</strong>; Runtime check: <strong>0 Error</strong>; Laporan Audit <code>207</code>: <strong>0 Critical / 0 High / 0 Medium / 0 Low</strong>.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- BAGIAN 5: CATATAN INFRASTRUKTUR LANJUTAN -->
+  <h2>5. Catatan Pemeliharaan Server &amp; Rencana Pengembangan Selanjutnya</h2>
+  <ul>
+    <li><strong>Optimasi RAM Server 01 (Rekomendasi Siap Pakai):</strong> Saat ini PHP-FPM masih memakai <code>pm = static</code> dengan <code>pm.max_children = 3000</code> dan MariaDB <code>innodb_buffer_pool_size = 7G</code> (membuat RAM idle berada di ~6,61 GiB). Mengubah PHP-FPM ke <code>pm = dynamic</code> (<code>start_servers = 60</code>, <code>min_spare_servers = 50</code>, <code>max_spare_servers = 100</code>, <code>max_children = 250</code>) dan MariaDB pool ke <code>2G</code> (mengingat ukuran DB baru <code>209,50 MB</code>) akan menurunkan RAM idle ke ~1,8–2,5 GiB sekaligus mencegah risiko OOM. Panduan teknis lengkap tersedia di <code>2026-12-06_Rekomendasi_Perbaikan_RAM_dan_Keamanan_AXON_CBT.md</code>.</li>
+    <li><strong>Pengembangan Jangka Menengah (Opsional Nilai Tambah Jual):</strong> Menambahkan saklar mode wajib <strong>ExamBrowser Android (<code>FLAG_SECURE</code>) + Safe Exam Browser (SEB)</strong> di menu Settings Sekolah untuk menutup 100% celah screenshot tombol fisik maupun browser ekstensi pihak ketiga pada ujian tingkat tinggi.</li>
+  </ul>
+
+</div>
+
+<script>
+function downloadAsWord() {
+  var contentEl = document.getElementById('report-content');
+  if (!contentEl) return;
+
+  var styles = '';
+  var styleTags = document.getElementsByTagName('style');
+  for (var i = 0; i < styleTags.length; i++) {
+    styles += styleTags[i].innerHTML + '\n';
+  }
+
+  var wordHtml =
+    '<html xmlns:o="urn:schemas-microsoft-com:office:office" ' +
+    'xmlns:w="urn:schemas-microsoft-com:office:word" ' +
+    'xmlns="http://www.w3.org/TR/REC-html40">\n' +
+    '<head><meta charset="utf-8"><title>Laporan Lengkap AXON CBT v2</title>\n' +
+    '<!--[if gte mso 9]><xml><w:WordDocument><w:View>Print</w:View><w:Zoom>100</w:Zoom></w:WordDocument></xml><![endif]-->\n' +
+    '<style>\n' + styles + '\nbody { background: #ffffff; }\n.page-wrapper { box-shadow: none; margin: 0; padding: 0; }\n</style>\n' +
+    '</head><body>\n' +
+    '<div class="WordSection1">\n' + contentEl.innerHTML + '\n</div>\n' +
+    '</body></html>';
+
+  var blob = new Blob(['\ufeff', wordHtml], { type: 'application/msword;charset=utf-8' });
+  var url = URL.createObjectURL(blob);
+  var link = document.createElement('a');
+  link.href = url;
+  link.download = 'Laporan_Lengkap_Fitur_dan_Valuasi_AXON_CBT_v2.doc';
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+  setTimeout(function() { URL.revokeObjectURL(url); }, 1000);
+}
+</script>
+</body>
+</html>

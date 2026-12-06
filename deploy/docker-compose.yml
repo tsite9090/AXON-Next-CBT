@@ -1,0 +1,55 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: axon_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-axon_v2}
+      POSTGRES_USER: ${POSTGRES_USER:-axon_app}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-axon_dev_password}
+    ports:
+      - "5432:5432"
+    volumes:
+      - axon_pg_data:/var/lib/postgresql/data
+      - ../database/migrations/001_v2_axon_schema.sql:/docker-entrypoint-initdb.d/001_v2_axon_schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-axon_app} -d ${POSTGRES_DB:-axon_v2}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    container_name: axon_redis
+    restart: unless-stopped
+    command: >
+      redis-server
+      --appendonly yes
+      --maxmemory 512mb
+      --maxmemory-policy allkeys-lru
+    ports:
+      - "6379:6379"
+    volumes:
+      - axon_redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  adminer:
+    image: adminer:4.8.1
+    container_name: axon_adminer
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      ADMINER_DEFAULT_SERVER: postgres
+      ADMINER_DESIGN: nette
+    ports:
+      - "8080:8080"
+
+volumes:
+  axon_pg_data:
+  axon_redis_data:
